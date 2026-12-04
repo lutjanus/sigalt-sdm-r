@@ -1,0 +1,13 @@
+Package: sigaltSDM
+Type: Package
+Title: Species distribution models - occurrences, MaxEnt, Random Forest, BRT, ExDet and change indicators
+Version: 0.1.0
+Authors@R: person("Eduardo Juventino", "Ramírez Chávez", role = c("aut", "cre"),
+                  email = "sigaltsig@gmail.com")
+Description: Occurrence cleaning and thinning, random or target-group background, correlation filter, spatial-block cross-validation, partial ROC, a MaxEnt wrapper (calibration, AICc and prediction from .lambdas files), Random Forest and BRT for presence–background data, ExDet novelty, and area-weighted change indicators (gain, loss, Jaccard, Schoener's D), plus a full pipeline driven by one YAML file.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: terra, sf, randomForest, gbm, MASS, yaml, jsonlite, utils, stats, graphics, grDevices, tools
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3

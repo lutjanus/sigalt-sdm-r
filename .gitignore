@@ -1,0 +1,11 @@
+.Rproj.user/
+.Rhistory
+.RData
+*.Rcheck/
+*.tar.gz
+outputs/
+*.pt
+*.mp4
+*.MP4
+maxent.jar
+.DS_Store

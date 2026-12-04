@@ -1,0 +1,39 @@
+# Example configuration for: python -m sigalt_sdm.run_sdm examples/sdm_config.yaml
+# Paths are relative to where you run the command.
+
+occurrences: data/occurrences_clean.csv      # lon/lat CSV (output of sigalt_sdm.occurrences)
+
+environment:
+  present: data/env/present                  # folder with one raster per variable
+  scenarios:                                 # same file names as present/
+    ssp126_2050: data/env/ssp126_2050
+    ssp585_2050: data/env/ssp585_2050
+
+accessible_area: data/M.gpkg                 # calibration area (M); omit to use all valid cells
+
+background:
+  n: 10000
+  target_group: null                         # CSV/GPKG of related taxa to correct sampling bias
+  sigma_cells: 2.0                           # smoothing of the bias surface
+
+variables: null                              # list of layer names, or null to use the correlation filter
+correlation_threshold: 0.7
+priority: []                                 # layers to keep first when two are correlated
+
+cv:
+  block_size: 2.0                            # block side in map units (degrees for lon/lat grids)
+  k: 4
+
+algorithms: [rf, brt]                        # add maxent to calibrate MaxEnt (needs Java + maxent.jar)
+maxent:
+  jar: tools/maxent.jar
+  features: [l, lq, lqh]
+  rm: [0.5, 1, 2, 3, 4]
+  memory: 2g
+
+threshold: p10                               # p10, p5, mtp or maxsss
+polygons: null                               # e.g. data/protected_areas.gpkg for zonal indicators
+polygon_field: null
+
+out: outputs/sdm
+seed: 42

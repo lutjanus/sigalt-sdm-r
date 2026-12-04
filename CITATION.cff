@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "sigalt-sdm-r: Species distribution models - occurrences, MaxEnt, Random Forest, BRT, ExDet and change indicators"
+version: 0.1.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/lutjanus/sigalt-sdm-r"
+authors:
+  - family-names: "Ramírez Chávez"
+    given-names: "Eduardo Juventino"
+    affiliation: "Universidad Autónoma Metropolitana Iztapalapa, Departamento de Hidrobiología"
+# doi: 10.5281/zenodo.XXXXXXX   # add after the first Zenodo release
